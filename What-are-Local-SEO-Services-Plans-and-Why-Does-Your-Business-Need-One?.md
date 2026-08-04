@@ -39,9 +39,13 @@ Not all SEO providers are the same. Before you choose one, you need to see what 
 Look for things like:
 
 • Pricing
+
 • Customized strategies
+
 • Regular performance reports
+
 • SEO practices
+
 • Experience with businesses
 
 The best providers offer [**Affordable Local SEO Packages**](https://www.pixelglobalit.com/local-seo-packages/) that do not compromise on quality, so businesses of all sizes can get professional optimisation services.
