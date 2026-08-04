@@ -21,9 +21,13 @@ More and more people are using search engines to find businesses near them. If y
 Here are some benefits of SEO:
 
 • Increased visibility in local search results
+
 • More website traffic from people near you
+
 • More phone calls, inquiries and store visits
+
 • Better online credibility because of customer reviews
+
 • Better return on investment compared to advertising
 
 Choosing the local SEO services plan will help your business improve its rankings, generate leads and build a strong online presence.
